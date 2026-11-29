@@ -1,31 +1,116 @@
 <!DOCTYPE html>
-<main>
-      <section class="hero" aria-labelledby="page-title">
-        <p class="eyebrow">Student Portfolio</p>
-        <h1 id="page-title">My academic work</h1>
-        <p class="intro">A collection of selected projects, reflections, and constructive feedback.</p>
-      </section>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Work | Your Name</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-      <section id="work" class="section" aria-labelledby="work-title">
-        <div class="section-heading">
-          <p class="eyebrow">01</p>
-          <h2 id="work-title">Studio Reports</h2>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fa-solid fa-route"></i> Your Name
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="studio.html" class="active">Studio Work</a></li>
+                <li><a href="coursework.html">6-Credit Coursework</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
-        <div class="card-grid">
-          <article class="card">
-            <p class="card-meta">
-            <h3> Assessment 3 - Final Report: Tottenham</h3>
-            <p> This report was produced for a studio for a site in Melbourne's west, in the suburb of Tottenham. The studio focused on...</p>
-            <p> <img src="IMG_6407.jpeg" alt="Community Infrastructure Report Cover Page" width="250"></p>
-            <p> <a href="366a66f6d513e3f7f6b5126fdb5b2b7b5b4d9ac7.pdf" download>Download PDF</a></p>
-          </article>
-          
-          <article class="card">
-            <p class="card-meta">
-            <h3> Assessment 3 - Final Report: Jacana</h3>
-            <p> This report was produced for a collaborative studio with Master of Architecture students with the site located in Melbourne's north, in the suburb of Glenroy. The UPD studio focused on inclusive mobility whilst the Architecture students focused on social housing.</p>
-            <p> <img src="IMG_6407.jpeg" alt="Community Infrastructure Report Cover Page" width="250"></p>
-            <p> <a href="366a66f6d513e3f7f6b5126fdb5b2b7b5b4d9ac7.pdf" download>Download PDF</a></p>
-          </article>
+    </nav>
 
-        </html>
+    <main>
+        <div class="page-header">
+            <div class="page-header-inner">
+                <span class="page-badge"> Urban Planning and Design Studio Final Reports and Coursework</span>
+                <h1>Studio Work</h1>
+                <p>Major site-based planning studios integrating transport corridor design, precinct masterplanning, and strategic policy interventions.</p>
+            </div>
+        </div>
+
+        <section class="container">
+            <div class="studio-list">
+                
+                <!-- Studio Project 1 -->
+                <article class="studio-card">
+                    <div class="studio-visual">
+                        <i class="fa-solid fa-train-tram"></i>
+                        <span>Transforming a suburb in Melbourne's north into a more inclusive, equitable and child-friendly precinct</span>
+                    </div>
+                    <div class="studio-body">
+                        <div>
+                            <div class="meta-row">
+                                <span>UPD5002 &bull; Inclusive City Studio</span>
+                                <span>Semester 2, 2026</span>
+                            </div>
+                            <h2> Child-Friendly Jacana Station precicnt and surrounds</h2>
+                            <p>
+                                Developed an inclusive mobility report in collaboration with the Architecture studio (focused on social housing) in Melbourne's north around an underutilised and unsafe suburban railway station. Proposed multi-modal integration, active transport greenways, better bus networks to shift local trips away from private vehicles.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">QGIS</span>
+                                <span class="tech-pill">Adobe Illustrator</span>
+                                <span class="tech-pill">Streetmix</span>
+                                <span class="tech-pill">Isochrone Mapping</span>
+                            </div>
+                        </div>
+                        <div class="btn-group">
+                            <a href="#" class="btn btn-primary" target="_blank">
+                                <p> <img src="IMG_6407.jpeg" alt="Community Infrastructure Report Cover Page" width="250"></p>
+                              <i class="366a66f6d513e3f7f6b5126fdb5b2b7b5b4d9ac7.pdf"></i> View Studio Report
+                            </a>
+                            <a href="#" class="btn btn-outline" target="_blank">
+                                <i class="fa-solid fa-map"></i> Poster Boards
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Studio Project 2 -->
+                <article class="studio-card">
+                    <div class="studio-visual" style="background: linear-gradient(135deg, #2E8B57, #1E6B43);">
+                        <i class="fa-solid fa-person-walking"></i>
+                        <span>Streetscape Redesign</span>
+                    </div>
+                    <div class="studio-body">
+                        <div>
+                            <div class="meta-row">
+                                <span>PLAN900Y &bull; Urban Design & Mobility Studio</span>
+                                <span>Semester 1, 2026</span>
+                            </div>
+                            <h2>Reclaiming High Street: Complete Streets & Pedestrian Priority</h2>
+                            <p>
+                                Audited pedestrian volumes, kerbside loading conflicts, and cyclist safety along a congested arterial high street. Designed cross-sectional street reallocations featuring separated cycle tracks, widened footpaths, and signalized crossings.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">AutoCAD</span>
+                                <span class="tech-pill">Rhino 3D</span>
+                                <span class="tech-pill">Pedestrian Level of Service</span>
+                                <span class="tech-pill">InDesign</span>
+                            </div>
+                        </div>
+                        <div class="btn-group">
+                            <a href="#" class="btn btn-primary" target="_blank">
+                                <i class="fa-solid fa-file-pdf"></i> Design Portfolio
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Your Name &bull; Transport Planning Academic Portfolio</p>
+    </footer>
+
+</body>
+</html>
