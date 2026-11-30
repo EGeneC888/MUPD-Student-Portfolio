@@ -8,7 +8,7 @@
     --text-muted: #64748B;
     --border-color: #E2E8F0;
     --skybus-red: #EE3124;
-    --bus-orange: #FF8200;
+    --walk-yellow: #FFCC00;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-serif: 'Source Serif 4', Georgia, serif;
 }
@@ -233,6 +233,14 @@ main {
 .btn-skybus:hover {
     background-color: #ee3124;
 }
+
+.btn-walk {
+    background-color: var(--walk-yellow);
+    color: white;
+}
+
+.btn-walk:hover {
+    background-color:#ffcc00;
 
 .btn-outline {
     border: 1px solid var(--border-color);
