@@ -241,6 +241,7 @@ main {
 
 .btn-walk:hover {
     background-color:#ffcc00;
+}
 
 .btn-outline {
     border: 1px solid var(--border-color);
