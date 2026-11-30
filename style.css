@@ -70,7 +70,7 @@ nav {
     font-weight: 500;
     font-size: 0.95rem;
     padding-bottom: 0.25rem;
-    border-bottom: 2px solid transparent;
+    border-bottom: 2px  transparent;
     transition: all 0.2s;
 }
 
@@ -223,6 +223,15 @@ main {
 
 .btn-primary:hover {
     background-color: #0a365c;
+}
+
+.btn-skybus {
+    background-color: var(--skybus-red);
+    color: white;
+}
+
+.btn-skybus:hover {
+    background-color: #ee3124;
 }
 
 .btn-outline {
