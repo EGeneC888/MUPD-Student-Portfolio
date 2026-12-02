@@ -243,6 +243,15 @@ main {
     background-color:#ffcc00;
 }
 
+.btn-accent {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.btn-accent:hover {
+    background-color:#e07a5f;
+}
+
 .btn-outline {
     border: 1px solid var(--border-color);
     color: var(--text-dark);
