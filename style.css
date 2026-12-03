@@ -232,6 +232,7 @@ main {
 
 .btn-secondary:hover {
     background-color: #2e8b57;
+}
 
 .btn-skybus {
     background-color: var(--skybus-red);
