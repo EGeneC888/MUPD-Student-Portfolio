@@ -8,7 +8,7 @@
     --text-muted: #64748B;
     --border-color: #E2E8F0;
     --skybus-red: #EE3124;
-    --walk-yellow: #FFEE8C;
+    --walk-yellow: #E1B12C;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-serif: 'Source Serif 4', Georgia, serif;
 }
@@ -249,7 +249,7 @@ main {
 }
 
 .btn-walk:hover {
-    background-color:#ffee8c;
+    background-color:#e1b12c;
 }
 
 .btn-accent {
